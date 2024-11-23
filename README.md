@@ -53,27 +53,22 @@ Run the script manually with the following command:
 ```bash
 python reservation_script.py
 
-Automatically via Cron Job
+##Automatically via Cron Job
+Navigate to the project directory:
+
+bash
+cd /path/to/your/project
 Open the crontab file:
 
 bash
+```
 crontab -e
 Add a new cron job to run the script at the desired time:
+```
 
-bash - 
+bash
+```
 # Example: Run the script every day at 8:00 AM
 0 8 * * * cd /path/to/your/project && /usr/bin/python3 reservation_script.py
 Save and exit the crontab editor.
-
-Additional Notes
-Error Handling: Make sure to implement error handling in your script to manage situations like website downtime or incorrect login credentials.
-Logging: Implement logging to keep track of the script's execution and for debugging purposes. You can use Python's built-in logging module to log important events and errors.
-
-License
-This project is licensed under the MIT License. See the LICENSE file for more details.
-
-Contributing
-Feel free to open issues or submit pull requests to contribute to this project.
-
-Contact
-For any questions or support, please contact [your_email@example.com].
+```
