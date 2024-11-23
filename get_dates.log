@@ -1,0 +1,1223 @@
+2024-11-06 12:16:01,665 - INFO - Scheduler loop started at 12:16:01
+2024-11-06 12:16:10,666 - INFO - Starting the fetch_and_check_dates function
+2024-11-06 12:16:10,666 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-06 12:16:10,815 - INFO - Received response with status code: 200
+2024-11-06 12:16:10,815 - INFO - Successfully decoded JSON response
+2024-11-06 12:16:10,816 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '66', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}]
+2024-11-06 12:16:10,816 - INFO - Target date: 2024-11-14
+2024-11-06 12:16:10,818 - INFO - Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 12:16:10,818 - INFO - Running ReservationScheduler.py with parameters
+2024-11-06 12:16:11,132 - INFO - Making reservation started
+2024-11-06 12:16:11,133 - INFO -  for slot: Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 12:16:11,133 - INFO - Local CET Time: 2024-11-14 17:00:00
+2024-11-06 12:16:11,133 - INFO - UTC Time: 2024-11-14 16:00:00
+2024-11-06 12:16:11,133 - INFO - Unix Timestamp: 1731596400
+2024-11-06 12:16:11,133 - INFO - ====== WebDriver manager ======
+2024-11-06 12:16:11,505 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 12:16:11,741 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 12:16:11,847 - INFO - Driver [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver] found in cache
+2024-11-06 12:16:11,847 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-06 12:16:20,260 - INFO - Opened the website
+2024-11-06 12:16:23,092 - INFO - Logged in successfully
+2024-11-06 12:16:23,092 - INFO - Starting the reservation process
+2024-11-06 12:16:30,201 - INFO - Navigated to reservations page
+2024-11-06 12:16:31,206 - INFO - Timeslot: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 12:16:31,206 - INFO - start_timestamp: 1731600000 
+2024-11-06 12:16:31,207 - INFO - timestamp in url: 1731600000
+2024-11-06 12:16:33,612 - ERROR - Court 4303 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:16:36,086 - ERROR - Court 4300 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:16:38,304 - ERROR - Court 4302 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:16:40,593 - ERROR - Court 4301 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:16:43,168 - ERROR - Court 4299 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:16:45,464 - ERROR - Court 4293 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:16:45,488 - INFO - timestamp in url: 1731601800
+2024-11-06 12:16:52,546 - ERROR - Court 4303 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:16:55,053 - ERROR - Court 4300 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:16:57,811 - ERROR - Court 4302 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:00,104 - ERROR - Court 4301 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:02,285 - ERROR - Court 4299 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:04,609 - ERROR - Court 4293 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:04,609 - INFO - timestamp in url: 1731603600
+2024-11-06 12:17:06,843 - ERROR - Court 4303 is not available at timestamp 1731603600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:09,066 - ERROR - Court 4300 is not available at timestamp 1731603600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:11,292 - ERROR - Court 4302 is not available at timestamp 1731603600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:13,507 - ERROR - Court 4301 is not available at timestamp 1731603600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:15,697 - ERROR - Court 4299 is not available at timestamp 1731603600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:17,855 - ERROR - Court 4293 is not available at timestamp 1731603600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:17,856 - INFO - timestamp in url: 1731605400
+2024-11-06 12:17:20,018 - ERROR - Court 4303 is not available at timestamp 1731605400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:22,189 - ERROR - Court 4300 is not available at timestamp 1731605400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:24,323 - ERROR - Court 4302 is not available at timestamp 1731605400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:26,491 - ERROR - Court 4301 is not available at timestamp 1731605400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:28,663 - ERROR - Court 4299 is not available at timestamp 1731605400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:30,820 - ERROR - Court 4293 is not available at timestamp 1731605400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:17:30,820 - INFO - No courts are available within the specified time range.
+2024-11-06 12:17:30,824 - INFO - Total time: 59.61387777328491 seconds
+2024-11-06 12:17:42,038 - INFO - Browser closed
+2024-11-06 12:24:01,702 - INFO - Scheduler loop started at 12:24:01
+2024-11-06 12:24:10,704 - INFO - Starting the fetch_and_check_dates function
+2024-11-06 12:24:10,704 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-06 12:24:10,891 - INFO - Received response with status code: 200
+2024-11-06 12:24:10,891 - INFO - Successfully decoded JSON response
+2024-11-06 12:24:10,891 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '66', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}]
+2024-11-06 12:24:10,891 - INFO - Target date: 2024-11-14
+2024-11-06 12:24:10,897 - INFO - Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 12:24:10,897 - INFO - Running ReservationScheduler.py with parameters
+2024-11-06 12:24:11,238 - INFO - Making reservation started
+2024-11-06 12:24:11,238 - INFO -  for slot: Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 12:24:11,238 - INFO - Local CET Time: 2024-11-14 17:00:00
+2024-11-06 12:24:11,238 - INFO - UTC Time: 2024-11-14 16:00:00
+2024-11-06 12:24:11,238 - INFO - Unix Timestamp: 1731596400
+2024-11-06 12:24:11,238 - INFO - ====== WebDriver manager ======
+2024-11-06 12:24:11,524 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 12:24:11,811 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 12:24:11,919 - INFO - Driver [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver] found in cache
+2024-11-06 12:24:11,919 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-06 12:24:21,336 - INFO - Opened the website
+2024-11-06 12:24:30,918 - INFO - Logged in successfully
+2024-11-06 12:24:30,918 - INFO - Starting the reservation process
+2024-11-06 12:24:31,452 - INFO - Navigated to reservations page
+2024-11-06 12:24:32,457 - INFO - Timeslot: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 12:24:32,457 - INFO - start_timestamp: 1731600000 
+2024-11-06 12:24:32,457 - INFO - timestamp in url: 1731600000
+2024-11-06 12:24:34,761 - ERROR - Court 4303 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:24:37,393 - ERROR - Court 4300 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:24:39,627 - ERROR - Court 4302 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:24:42,118 - ERROR - Court 4301 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:24:46,621 - ERROR - Court 4299 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:24:51,104 - ERROR - Court 4293 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:24:51,148 - INFO - timestamp in url: 1731601800
+2024-11-06 12:24:58,588 - ERROR - Court 4303 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:25:05,457 - ERROR - Court 4300 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:25:10,217 - ERROR - Court 4302 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:25:14,085 - ERROR - Court 4301 is not available at timestamp 1731601800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 12:25:16,760 - ERROR - Court 4299 is not available at timestamp 1731601800: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:679:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:147:4
+GeckoDriver.prototype.navigateTo@chrome://remote/content/marionette/driver.sys.mjs:859:39
+despatch@chrome://remote/content/marionette/server.sys.mjs:318:40
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+observe@resource://gre/modules/AsyncShutdown.sys.mjs:569:17
+
+2024-11-06 12:25:17,017 - ERROR - Court 4293 is not available at timestamp 1731601800: Message: Failed to decode response from marionette
+
+2024-11-06 12:25:17,017 - INFO - timestamp in url: 1731603600
+2024-11-06 12:25:17,018 - ERROR - Court 4303 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,019 - ERROR - Court 4300 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,020 - ERROR - Court 4302 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,021 - ERROR - Court 4301 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,022 - ERROR - Court 4299 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,022 - ERROR - Court 4293 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,022 - INFO - timestamp in url: 1731605400
+2024-11-06 12:25:17,023 - ERROR - Court 4303 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,024 - ERROR - Court 4300 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,025 - ERROR - Court 4302 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,025 - ERROR - Court 4301 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,026 - ERROR - Court 4299 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,027 - ERROR - Court 4293 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 12:25:17,027 - INFO - No courts are available within the specified time range.
+2024-11-06 12:25:17,027 - INFO - Total time: 44.57001781463623 seconds
+2024-11-06 12:25:27,047 - INFO - Browser closed
+2024-11-06 12:57:01,798 - INFO - Scheduler loop started at 12:57:01
+2024-11-06 12:57:10,800 - INFO - Starting the fetch_and_check_dates function
+2024-11-06 12:57:10,800 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-06 12:57:10,960 - INFO - Received response with status code: 200
+2024-11-06 12:57:10,960 - INFO - Successfully decoded JSON response
+2024-11-06 12:57:10,960 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '66', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}]
+2024-11-06 12:57:10,960 - INFO - Target date: 2024-11-14
+2024-11-06 12:57:10,965 - INFO - Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 12:57:10,965 - INFO - Running ReservationScheduler.py with parameters
+2024-11-06 12:57:11,288 - INFO - Making reservation started
+2024-11-06 12:57:11,288 - INFO -  for slot: Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 12:57:11,288 - INFO - Local CET Time: 2024-11-14 17:00:00
+2024-11-06 12:57:11,288 - INFO - UTC Time: 2024-11-14 16:00:00
+2024-11-06 12:57:11,288 - INFO - Unix Timestamp: 1731596400
+2024-11-06 12:57:11,288 - INFO - ====== WebDriver manager ======
+2024-11-06 12:57:11,679 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 12:57:11,931 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 12:57:12,035 - INFO - Driver [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver] found in cache
+2024-11-06 12:57:12,035 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-06 12:57:21,237 - INFO - Opened the website
+2024-11-06 12:57:22,295 - INFO - Logged in successfully
+2024-11-06 12:57:22,300 - INFO - Saved cookies: []
+2024-11-06 12:57:22,301 - INFO - Starting the reservation process
+2024-11-06 12:57:22,569 - INFO - Navigated to reservations page
+Traceback (most recent call last):
+  File "/home/Koen/reservationtool_env/ReservationScheduler.py", line 178, in <module>
+    main()
+  File "/home/Koen/reservationtool_env/ReservationScheduler.py", line 175, in main
+    MakeReservation(my_username, my_password, year, month, day, start_time_hh, start_time_min, end_time_hh, end_time_min, order)
+  File "/home/Koen/reservationtool_env/ReservationScheduler.py", line 96, in MakeReservation
+    driver.add_cookie(cookie) 
+                      ^^^^^^
+NameError: name 'cookie' is not defined. Did you mean: 'cookies'?
+2024-11-06 12:57:23,683 - ERROR - Subprocess failed with error: Command '['python3', '/home/Koen/reservationtool_env/ReservationScheduler.py', '2024', '11', '14', '17', '0']' returned non-zero exit status 1.
+2024-11-06 13:02:02,479 - INFO - Scheduler loop started at 13:02:02
+2024-11-06 13:02:10,482 - INFO - Starting the fetch_and_check_dates function
+2024-11-06 13:02:10,482 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-06 13:02:10,656 - INFO - Received response with status code: 200
+2024-11-06 13:02:10,656 - INFO - Successfully decoded JSON response
+2024-11-06 13:02:10,656 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '66', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}]
+2024-11-06 13:02:10,656 - INFO - Target date: 2024-11-14
+2024-11-06 13:02:10,659 - INFO - Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 13:02:10,659 - INFO - Running ReservationScheduler.py with parameters
+2024-11-06 13:02:11,010 - INFO - Making reservation started
+2024-11-06 13:02:11,010 - INFO -  for slot: Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 13:02:11,010 - INFO - Local CET Time: 2024-11-14 17:00:00
+2024-11-06 13:02:11,010 - INFO - UTC Time: 2024-11-14 16:00:00
+2024-11-06 13:02:11,010 - INFO - Unix Timestamp: 1731596400
+2024-11-06 13:02:11,010 - INFO - ====== WebDriver manager ======
+2024-11-06 13:02:11,288 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 13:02:11,393 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 13:02:11,487 - INFO - Driver [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver] found in cache
+2024-11-06 13:02:11,488 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-06 13:02:20,734 - INFO - Opened the website
+2024-11-06 13:02:50,203 - INFO - Logged in successfully
+2024-11-06 13:02:50,243 - INFO - Saved cookies: []
+2024-11-06 13:02:50,243 - INFO - Starting the reservation process
+2024-11-06 13:02:53,668 - INFO - Navigated to reservations page
+2024-11-06 13:02:54,853 - INFO - Timeslot: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 13:02:54,906 - INFO - start_timestamp: 1731600000 
+2024-11-06 13:02:54,906 - INFO - timestamp in url: 1731600000
+2024-11-06 13:03:09,597 - ERROR - Court 4303 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 13:03:17,924 - ERROR - Court 4300 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 13:03:36,434 - ERROR - Court 4302 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 13:03:59,452 - ERROR - Court 4301 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 13:04:21,276 - ERROR - Court 4299 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 13:04:42,319 - ERROR - Court 4293 is not available at timestamp 1731600000: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:679:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:147:4
+GeckoDriver.prototype.findElement@chrome://remote/content/marionette/driver.sys.mjs:1539:15
+despatch@chrome://remote/content/marionette/server.sys.mjs:318:40
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+observe@resource://gre/modules/AsyncShutdown.sys.mjs:569:17
+
+2024-11-06 13:04:42,366 - INFO - timestamp in url: 1731601800
+2024-11-06 13:04:43,080 - ERROR - Court 4303 is not available at timestamp 1731601800: Message: Failed to decode response from marionette
+
+2024-11-06 13:04:43,082 - ERROR - Court 4300 is not available at timestamp 1731601800: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,082 - ERROR - Court 4302 is not available at timestamp 1731601800: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,083 - ERROR - Court 4301 is not available at timestamp 1731601800: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,084 - ERROR - Court 4299 is not available at timestamp 1731601800: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,084 - ERROR - Court 4293 is not available at timestamp 1731601800: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,084 - INFO - timestamp in url: 1731603600
+2024-11-06 13:04:43,085 - ERROR - Court 4303 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,086 - ERROR - Court 4300 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,086 - ERROR - Court 4302 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,087 - ERROR - Court 4301 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,088 - ERROR - Court 4299 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,089 - ERROR - Court 4293 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,089 - INFO - timestamp in url: 1731605400
+2024-11-06 13:04:43,090 - ERROR - Court 4303 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,090 - ERROR - Court 4300 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,091 - ERROR - Court 4302 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,091 - ERROR - Court 4301 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,092 - ERROR - Court 4299 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,093 - ERROR - Court 4293 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:04:43,093 - INFO - No courts are available within the specified time range.
+2024-11-06 13:04:43,093 - INFO - Total time: 108.2800030708313 seconds
+2024-11-06 13:04:53,104 - INFO - Browser closed
+2024-11-06 13:07:02,043 - INFO - Scheduler loop started at 13:07:02
+2024-11-06 13:07:10,044 - INFO - Starting the fetch_and_check_dates function
+2024-11-06 13:07:10,044 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-06 13:07:10,191 - INFO - Received response with status code: 200
+2024-11-06 13:07:10,192 - INFO - Successfully decoded JSON response
+2024-11-06 13:07:10,192 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '66', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}]
+2024-11-06 13:07:10,192 - INFO - Target date: 2024-11-14
+2024-11-06 13:07:10,197 - INFO - Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 13:07:10,197 - INFO - Running ReservationScheduler.py with parameters
+2024-11-06 13:07:10,510 - INFO - Making reservation started
+2024-11-06 13:07:10,511 - INFO -  for slot: Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 13:07:10,511 - INFO - Local CET Time: 2024-11-14 17:00:00
+2024-11-06 13:07:10,511 - INFO - UTC Time: 2024-11-14 16:00:00
+2024-11-06 13:07:10,511 - INFO - Unix Timestamp: 1731596400
+2024-11-06 13:07:10,511 - INFO - ====== WebDriver manager ======
+2024-11-06 13:07:10,772 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 13:07:10,882 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 13:07:10,988 - INFO - Driver [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver] found in cache
+2024-11-06 13:07:10,988 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-06 13:07:20,171 - INFO - Opened the website
+2024-11-06 13:07:21,088 - INFO - Logged in successfully
+2024-11-06 13:07:21,169 - INFO - Saved cookies: []
+2024-11-06 13:07:21,169 - INFO - Starting the reservation process
+2024-11-06 13:07:21,576 - INFO - Navigated to reservations page
+2024-11-06 13:07:22,576 - INFO - Timeslot: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 13:07:22,576 - INFO - start_timestamp: 1731600000 
+2024-11-06 13:07:22,576 - INFO - timestamp in url: 1731600000
+2024-11-06 13:07:24,989 - ERROR - Court 4300 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 13:07:27,276 - ERROR - Court 4303 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 13:07:29,518 - ERROR - Court 4302 is not available at timestamp 1731600000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-06 13:07:31,842 - ERROR - Court 4301 is not available at timestamp 1731600000: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:679:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:147:4
+GeckoDriver.prototype.findElement@chrome://remote/content/marionette/driver.sys.mjs:1539:15
+despatch@chrome://remote/content/marionette/server.sys.mjs:318:40
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+observe@resource://gre/modules/AsyncShutdown.sys.mjs:569:17
+
+2024-11-06 13:07:31,855 - ERROR - Court 4299 is not available at timestamp 1731600000: Message: WebDriver session does not exist, or is not active
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+InvalidSessionIDError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:448:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.session@chrome://remote/content/shared/webdriver/Assert.sys.mjs:37:4
+despatch@chrome://remote/content/marionette/server.sys.mjs:315:19
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2024-11-06 13:07:31,858 - ERROR - Court 4293 is not available at timestamp 1731600000: Message: WebDriver session does not exist, or is not active
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+InvalidSessionIDError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:448:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.session@chrome://remote/content/shared/webdriver/Assert.sys.mjs:37:4
+despatch@chrome://remote/content/marionette/server.sys.mjs:315:19
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2024-11-06 13:07:31,858 - INFO - timestamp in url: 1731601800
+2024-11-06 13:07:31,869 - ERROR - Court 4300 is not available at timestamp 1731601800: Message: WebDriver session does not exist, or is not active
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+InvalidSessionIDError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:448:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.session@chrome://remote/content/shared/webdriver/Assert.sys.mjs:37:4
+despatch@chrome://remote/content/marionette/server.sys.mjs:315:19
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2024-11-06 13:07:32,044 - ERROR - Court 4303 is not available at timestamp 1731601800: Message: Failed to decode response from marionette
+
+2024-11-06 13:07:32,045 - ERROR - Court 4302 is not available at timestamp 1731601800: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,046 - ERROR - Court 4301 is not available at timestamp 1731601800: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,047 - ERROR - Court 4299 is not available at timestamp 1731601800: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,047 - ERROR - Court 4293 is not available at timestamp 1731601800: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,047 - INFO - timestamp in url: 1731603600
+2024-11-06 13:07:32,048 - ERROR - Court 4300 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,048 - ERROR - Court 4303 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,049 - ERROR - Court 4302 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,049 - ERROR - Court 4301 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,050 - ERROR - Court 4299 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,050 - ERROR - Court 4293 is not available at timestamp 1731603600: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,050 - INFO - timestamp in url: 1731605400
+2024-11-06 13:07:32,051 - ERROR - Court 4300 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,052 - ERROR - Court 4303 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,052 - ERROR - Court 4302 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,053 - ERROR - Court 4301 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,053 - ERROR - Court 4299 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,054 - ERROR - Court 4293 is not available at timestamp 1731605400: Message: Tried to run command without establishing a connection
+
+2024-11-06 13:07:32,054 - INFO - No courts are available within the specified time range.
+2024-11-06 13:07:32,054 - INFO - Total time: 9.47801923751831 seconds
+2024-11-06 13:07:42,062 - INFO - Browser closed
+2024-11-06 13:12:01,511 - INFO - Scheduler loop started at 13:12:01
+2024-11-06 13:12:10,512 - INFO - Starting the fetch_and_check_dates function
+2024-11-06 13:12:10,513 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-06 13:12:10,680 - INFO - Received response with status code: 200
+2024-11-06 13:12:10,680 - INFO - Successfully decoded JSON response
+2024-11-06 13:12:10,680 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '66', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}]
+2024-11-06 13:12:10,680 - INFO - Target date: 2024-11-14
+2024-11-06 13:12:10,685 - INFO - Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 13:12:10,685 - INFO - Running ReservationScheduler.py with parameters
+2024-11-06 13:12:10,998 - INFO - Making reservation started
+2024-11-06 13:12:10,998 - INFO -  for slot: Year: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 13:12:10,999 - INFO - Local CET Time: 2024-11-14 17:00:00
+2024-11-06 13:12:10,999 - INFO - UTC Time: 2024-11-14 16:00:00
+2024-11-06 13:12:10,999 - INFO - Unix Timestamp: 1731596400
+2024-11-06 13:12:10,999 - INFO - ====== WebDriver manager ======
+2024-11-06 13:12:11,085 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 13:12:11,189 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-06 13:12:11,290 - INFO - Driver [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver] found in cache
+2024-11-06 13:12:11,290 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-06 13:12:18,246 - INFO - Opened the website
+2024-11-06 13:12:19,128 - INFO - Logged in successfully
+2024-11-06 13:12:22,133 - INFO - Saved cookies: [{'name': 'PHPSESSID', 'value': 'h3dg51u57mctden37gh1fr5lc0', 'path': '/', 'domain': 'mypadelclubnijmegen.baanreserveren.nl', 'secure': True, 'httpOnly': True, 'sameSite': 'None'}]
+2024-11-06 13:12:22,133 - INFO - Starting the reservation process
+2024-11-06 13:12:22,409 - INFO - Navigated to reservations page
+2024-11-06 13:12:24,243 - INFO - Timeslot: 2024, Month: 11, Day: 14, Hour: 17, Minute: 0
+2024-11-06 13:12:24,243 - INFO - start_timestamp: 1731600000 
+2024-11-06 13:12:24,243 - INFO - timestamp in url: 1731600000
+2024-11-06 13:12:27,607 - INFO - Court 4300 is available at timestamp 1731600000!
+2024-11-06 13:12:38,845 - INFO - Browser closed
+2024-11-06 23:50:01,943 - INFO - Scheduler loop started at 23:50:01
+2024-11-06 23:50:10,945 - INFO - Starting the fetch_and_check_dates function
+2024-11-06 23:50:10,945 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-06 23:50:11,092 - INFO - Received response with status code: 200
+2024-11-06 23:50:11,092 - INFO - Successfully decoded JSON response
+2024-11-06 23:50:11,093 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '66', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}]
+2024-11-06 23:50:11,093 - INFO - Target date: 2024-11-15
+2024-11-06 23:50:11,098 - INFO - Year: 2024, Month: 11, Day: 15, Hour: 20, Minute: 0
+2024-11-06 23:50:11,098 - INFO - Running ReservationScheduler.py with parameters
+  File "/home/Koen/reservationtool_env/ReservationScheduler.py", line 80
+    Calculate the target time for 00:00:01 the next day
+                                                       ^
+IndentationError: unindent does not match any outer indentation level
+2024-11-06 23:50:11,116 - ERROR - Subprocess failed with error: Command '['python3', '/home/Koen/reservationtool_env/ReservationScheduler.py', '2024', '11', '15', '20', '0']' returned non-zero exit status 1.
+2024-11-07 23:50:01,752 - INFO - Scheduler loop started at 23:50:01
+2024-11-07 23:50:10,753 - INFO - Starting the fetch_and_check_dates function
+2024-11-07 23:50:10,753 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-07 23:50:10,929 - INFO - Received response with status code: 200
+2024-11-07 23:50:10,929 - INFO - Successfully decoded JSON response
+2024-11-07 23:50:10,929 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}]
+2024-11-07 23:50:10,929 - INFO - Target date: 2024-11-16
+2024-11-07 23:50:10,932 - INFO - Year: 2024, Month: 11, Day: 16, Hour: 20, Minute: 0
+2024-11-07 23:50:10,932 - INFO - Running ReservationScheduler.py with parameters
+  File "/home/Koen/reservationtool_env/ReservationScheduler.py", line 81
+    now = datetime.datetime.now()
+                                 ^
+IndentationError: unindent does not match any outer indentation level
+2024-11-07 23:50:10,950 - ERROR - Subprocess failed with error: Command '['python3', '/home/Koen/reservationtool_env/ReservationScheduler.py', '2024', '11', '16', '20', '0']' returned non-zero exit status 1.
+2024-11-08 00:28:01,500 - INFO - Scheduler loop started at 00:28:01
+2024-11-08 00:28:10,502 - INFO - Starting the fetch_and_check_dates function
+2024-11-08 00:28:10,503 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-08 00:28:10,665 - INFO - Received response with status code: 200
+2024-11-08 00:28:10,666 - INFO - Successfully decoded JSON response
+2024-11-08 00:28:10,666 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}]
+2024-11-08 00:28:10,666 - INFO - Target date: 2024-11-17
+2024-11-08 00:28:10,669 - INFO - Year: 2024, Month: 11, Day: 17, Hour: 20, Minute: 0
+2024-11-08 00:28:10,669 - INFO - Running ReservationScheduler.py with parameters
+2024-11-08 00:28:11,021 - INFO - Making reservation started
+2024-11-08 00:28:11,022 - INFO -  for slot: Year: 2024, Month: 11, Day: 17, Hour: 20, Minute: 0
+2024-11-08 00:28:11,022 - INFO - Local CET Time: 2024-11-17 20:00:00
+2024-11-08 00:28:11,022 - INFO - UTC Time: 2024-11-17 19:00:00
+2024-11-08 00:28:11,022 - INFO - Unix Timestamp: 1731866400
+2024-11-08 00:28:11,022 - INFO - ====== WebDriver manager ======
+2024-11-08 00:28:11,571 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-08 00:28:11,806 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-08 00:28:11,908 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-08 00:28:12,008 - INFO - Getting latest mozilla release info for v0.35.0
+2024-11-08 00:28:12,253 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.35.0/geckodriver-v0.35.0-linux64.tar.gz
+2024-11-08 00:28:12,767 - INFO - Driver downloading response is 200
+2024-11-08 00:28:12,984 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-08 00:28:13,333 - INFO - Driver has been saved in cache [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0]
+2024-11-08 00:28:13,333 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-08 00:28:26,589 - INFO - Opened the website
+2024-11-08 00:28:45,668 - INFO - Logged in successfully
+2024-11-08 00:28:48,820 - INFO - Saved cookies: [{'name': 'PHPSESSID', 'value': 'cgahh5ob0660ipuse44pf1h548', 'path': '/', 'domain': 'mypadelclubnijmegen.baanreserveren.nl', 'secure': True, 'httpOnly': True, 'sameSite': 'None'}]
+2024-11-08 00:28:48,836 - INFO - Starting the reservation process
+2024-11-08 00:28:49,563 - INFO - Navigated to reservations page
+2024-11-08 00:28:52,588 - INFO - Timeslot: 2024, Month: 11, Day: 17, Hour: 20, Minute: 0
+2024-11-08 00:28:52,590 - INFO - start_timestamp: 1731870000 
+2024-11-08 00:28:52,590 - INFO - timestamp in url: 1731870000
+2024-11-08 00:28:55,136 - ERROR - Court 4302 is not available at timestamp 1731870000: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-08 00:28:56,323 - ERROR - Court 4303 is not available at timestamp 1731870000: Message: Browsing context has been discarded
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchWindowError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:679:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.open@chrome://remote/content/shared/webdriver/Assert.sys.mjs:147:4
+GeckoDriver.prototype.findElement@chrome://remote/content/marionette/driver.sys.mjs:1539:15
+despatch@chrome://remote/content/marionette/server.sys.mjs:318:40
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2024-11-08 00:28:56,335 - ERROR - Court 4301 is not available at timestamp 1731870000: Message: WebDriver session does not exist, or is not active
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+InvalidSessionIDError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:448:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.session@chrome://remote/content/shared/webdriver/Assert.sys.mjs:37:4
+despatch@chrome://remote/content/marionette/server.sys.mjs:315:19
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2024-11-08 00:28:56,340 - ERROR - Court 4300 is not available at timestamp 1731870000: Message: WebDriver session does not exist, or is not active
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+InvalidSessionIDError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:448:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.session@chrome://remote/content/shared/webdriver/Assert.sys.mjs:37:4
+despatch@chrome://remote/content/marionette/server.sys.mjs:315:19
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2024-11-08 00:28:56,380 - ERROR - Court 4299 is not available at timestamp 1731870000: Message: WebDriver session does not exist, or is not active
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+InvalidSessionIDError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:448:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.session@chrome://remote/content/shared/webdriver/Assert.sys.mjs:37:4
+despatch@chrome://remote/content/marionette/server.sys.mjs:315:19
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2024-11-08 00:28:56,386 - ERROR - Court 4293 is not available at timestamp 1731870000: Message: WebDriver session does not exist, or is not active
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+InvalidSessionIDError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:448:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:515:13
+assert.session@chrome://remote/content/shared/webdriver/Assert.sys.mjs:37:4
+despatch@chrome://remote/content/marionette/server.sys.mjs:315:19
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2024-11-08 00:28:56,388 - INFO - timestamp in url: 1731871800
+2024-11-08 00:28:56,759 - ERROR - Court 4302 is not available at timestamp 1731871800: Message: Failed to decode response from marionette
+
+2024-11-08 00:28:56,761 - ERROR - Court 4303 is not available at timestamp 1731871800: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,761 - ERROR - Court 4301 is not available at timestamp 1731871800: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,762 - ERROR - Court 4300 is not available at timestamp 1731871800: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,763 - ERROR - Court 4299 is not available at timestamp 1731871800: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,763 - ERROR - Court 4293 is not available at timestamp 1731871800: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,764 - INFO - timestamp in url: 1731873600
+2024-11-08 00:28:56,764 - ERROR - Court 4302 is not available at timestamp 1731873600: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,765 - ERROR - Court 4303 is not available at timestamp 1731873600: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,765 - ERROR - Court 4301 is not available at timestamp 1731873600: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,766 - ERROR - Court 4300 is not available at timestamp 1731873600: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,767 - ERROR - Court 4299 is not available at timestamp 1731873600: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,767 - ERROR - Court 4293 is not available at timestamp 1731873600: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,767 - INFO - timestamp in url: 1731875400
+2024-11-08 00:28:56,768 - ERROR - Court 4302 is not available at timestamp 1731875400: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,768 - ERROR - Court 4303 is not available at timestamp 1731875400: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,769 - ERROR - Court 4301 is not available at timestamp 1731875400: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,770 - ERROR - Court 4300 is not available at timestamp 1731875400: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,770 - ERROR - Court 4299 is not available at timestamp 1731875400: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,771 - ERROR - Court 4293 is not available at timestamp 1731875400: Message: Tried to run command without establishing a connection
+
+2024-11-08 00:28:56,771 - INFO - No courts are available within the specified time range.
+2024-11-08 00:28:56,784 - INFO - Total time: 4.182463884353638 seconds
+2024-11-08 00:29:06,802 - INFO - Browser closed
+2024-11-09 00:28:02,022 - INFO - Scheduler loop started at 00:28:02
+2024-11-09 23:50:01,640 - INFO - Scheduler loop started at 23:50:01
+2024-11-09 23:50:10,072 - INFO - Starting the fetch_and_check_dates function
+2024-11-09 23:50:10,090 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-09 23:50:10,478 - INFO - Received response with status code: 200
+2024-11-09 23:50:10,478 - INFO - Successfully decoded JSON response
+2024-11-09 23:50:10,478 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}]
+2024-11-09 23:50:10,478 - INFO - Target date: 2024-11-18
+2024-11-09 23:50:10,485 - INFO - Year: 2024, Month: 11, Day: 18, Hour: 20, Minute: 0
+2024-11-09 23:50:10,486 - INFO - Running ReservationScheduler.py with parameters
+2024-11-09 23:50:10,642 - INFO - Starting the fetch_and_check_dates function
+2024-11-09 23:50:10,642 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-09 23:50:10,789 - INFO - Received response with status code: 200
+2024-11-09 23:50:10,789 - INFO - Successfully decoded JSON response
+2024-11-09 23:50:10,789 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}]
+2024-11-09 23:50:10,789 - INFO - Target date: 2024-11-18
+2024-11-09 23:50:10,791 - INFO - Year: 2024, Month: 11, Day: 18, Hour: 20, Minute: 0
+2024-11-09 23:50:10,791 - INFO - Running ReservationScheduler.py with parameters
+2024-11-09 23:50:10,806 - INFO - Making reservation started
+2024-11-09 23:50:10,806 - INFO -  for slot: Year: 2024, Month: 11, Day: 18, Hour: 20, Minute: 0
+2024-11-09 23:50:10,806 - INFO - Local CET Time: 2024-11-18 20:00:00
+2024-11-09 23:50:10,806 - INFO - UTC Time: 2024-11-18 19:00:00
+2024-11-09 23:50:10,806 - INFO - Unix Timestamp: 1731952800
+2024-11-09 23:50:10,807 - INFO - ====== WebDriver manager ======
+2024-11-09 23:50:10,991 - INFO - Making reservation started
+2024-11-09 23:50:10,991 - INFO -  for slot: Year: 2024, Month: 11, Day: 18, Hour: 20, Minute: 0
+2024-11-09 23:50:10,992 - INFO - Local CET Time: 2024-11-18 20:00:00
+2024-11-09 23:50:10,992 - INFO - UTC Time: 2024-11-18 19:00:00
+2024-11-09 23:50:10,992 - INFO - Unix Timestamp: 1731952800
+2024-11-09 23:50:10,992 - INFO - ====== WebDriver manager ======
+2024-11-09 23:50:11,318 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-09 23:50:11,318 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-09 23:50:11,425 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-09 23:50:11,425 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-09 23:50:11,533 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-09 23:50:11,533 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-09 23:50:11,624 - INFO - Getting latest mozilla release info for v0.35.0
+2024-11-09 23:50:11,631 - INFO - Getting latest mozilla release info for v0.35.0
+2024-11-09 23:50:11,856 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.35.0/geckodriver-v0.35.0-linux64.tar.gz
+2024-11-09 23:50:11,856 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.35.0/geckodriver-v0.35.0-linux64.tar.gz
+2024-11-09 23:50:12,375 - INFO - Driver downloading response is 200
+2024-11-09 23:50:12,387 - INFO - Driver downloading response is 200
+2024-11-09 23:50:12,700 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-09 23:50:12,847 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-09 23:50:13,523 - INFO - Driver has been saved in cache [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0]
+2024-11-09 23:50:13,524 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-09 23:50:13,765 - INFO - Driver has been saved in cache [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0]
+2024-11-09 23:50:13,766 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-09 23:50:25,537 - INFO - Opened the website
+2024-11-09 23:50:28,347 - INFO - Opened the website
+2024-11-09 23:56:12,065 - ERROR - An error occurred during login: Message: Navigation timed out after 300000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:740:5
+bail@chrome://remote/content/marionette/sync.sys.mjs:211:19
+
+2024-11-09 23:56:12,065 - INFO - Logged in successfully
+2024-11-09 23:56:15,105 - INFO - Saved cookies: [{'name': 'PHPSESSID', 'value': '4fcrp7n1sthhme2jvoj9h39vni', 'path': '/', 'domain': 'mypadelclubnijmegen.baanreserveren.nl', 'secure': True, 'httpOnly': True, 'sameSite': 'None'}]
+2024-11-09 23:56:15,116 - INFO - Waiting until after 00:00:01
+2024-11-10 00:00:01,156 - INFO - Starting the reservation process
+2024-11-10 00:00:01,580 - INFO - Navigated to reservations page
+2024-11-10 00:00:03,460 - INFO - Timeslot: 2024, Month: 11, Day: 18, Hour: 20, Minute: 0
+2024-11-10 00:00:03,460 - INFO - start_timestamp: 1731956400 
+2024-11-10 00:00:03,460 - INFO - timestamp in url: 1731956400
+2024-11-10 00:00:05,596 - ERROR - Court 4302 is not available at timestamp 1731956400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-10 00:00:07,704 - ERROR - Court 4303 is not available at timestamp 1731956400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-10 00:00:11,354 - INFO - Court 4301 is available at timestamp 1731956400!
+2024-11-10 00:00:21,826 - INFO - Browser closed
+2024-11-10 23:50:01,876 - INFO - Scheduler loop started at 23:50:01
+2024-11-10 23:50:10,877 - INFO - Starting the fetch_and_check_dates function
+2024-11-10 23:50:10,877 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-10 23:50:11,040 - INFO - Received response with status code: 200
+2024-11-10 23:50:11,040 - INFO - Successfully decoded JSON response
+2024-11-10 23:50:11,040 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}]
+2024-11-10 23:50:11,040 - INFO - Target date: 2024-11-19
+2024-11-10 23:50:11,046 - INFO - Year: 2024, Month: 11, Day: 19, Hour: 20, Minute: 0
+2024-11-10 23:50:11,046 - INFO - Running ReservationScheduler.py with parameters
+2024-11-10 23:50:11,358 - INFO - Making reservation started
+2024-11-10 23:50:11,358 - INFO -  for slot: Year: 2024, Month: 11, Day: 19, Hour: 20, Minute: 0
+2024-11-10 23:50:11,359 - INFO - Local CET Time: 2024-11-19 20:00:00
+2024-11-10 23:50:11,359 - INFO - UTC Time: 2024-11-19 19:00:00
+2024-11-10 23:50:11,359 - INFO - Unix Timestamp: 1732039200
+2024-11-10 23:50:11,359 - INFO - ====== WebDriver manager ======
+2024-11-10 23:50:11,458 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-10 23:50:11,568 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-10 23:50:11,672 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-10 23:50:11,772 - INFO - Getting latest mozilla release info for v0.35.0
+2024-11-10 23:50:12,012 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.35.0/geckodriver-v0.35.0-linux64.tar.gz
+2024-11-10 23:50:12,545 - INFO - Driver downloading response is 200
+2024-11-10 23:50:12,760 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-10 23:50:13,355 - INFO - Driver has been saved in cache [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0]
+2024-11-10 23:50:13,356 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-10 23:50:22,866 - INFO - Opened the website
+2024-11-10 23:50:23,877 - INFO - Logged in successfully
+2024-11-10 23:50:26,881 - INFO - Saved cookies: [{'name': 'PHPSESSID', 'value': 'k955jenakc8g1eteogt70ffq0l', 'path': '/', 'domain': 'mypadelclubnijmegen.baanreserveren.nl', 'secure': True, 'httpOnly': True, 'sameSite': 'None'}]
+2024-11-10 23:50:26,881 - INFO - Waiting until after 00:00:01
+2024-11-11 00:00:01,482 - INFO - Starting the reservation process
+2024-11-11 00:00:01,916 - INFO - Navigated to reservations page
+2024-11-11 00:00:03,767 - INFO - Timeslot: 2024, Month: 11, Day: 19, Hour: 20, Minute: 0
+2024-11-11 00:00:03,768 - INFO - start_timestamp: 1732042800 
+2024-11-11 00:00:03,768 - INFO - timestamp in url: 1732042800
+2024-11-11 00:00:05,918 - ERROR - Court 4302 is not available at timestamp 1732042800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-11 00:00:08,043 - ERROR - Court 4303 is not available at timestamp 1732042800: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-11 00:00:11,495 - INFO - Court 4301 is available at timestamp 1732042800!
+2024-11-11 00:00:21,962 - INFO - Browser closed
+2024-11-12 23:50:02,163 - INFO - Scheduler loop started at 23:50:02
+2024-11-12 23:50:10,165 - INFO - Starting the fetch_and_check_dates function
+2024-11-12 23:50:10,165 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-12 23:50:10,324 - INFO - Received response with status code: 200
+2024-11-12 23:50:10,324 - INFO - Successfully decoded JSON response
+2024-11-12 23:50:10,324 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}]
+2024-11-12 23:50:10,324 - INFO - Target date: 2024-11-21
+2024-11-12 23:50:10,329 - INFO - Year: 2024, Month: 11, Day: 21, Hour: 20, Minute: 30
+2024-11-12 23:50:10,329 - INFO - Running ReservationScheduler.py with parameters
+2024-11-12 23:50:10,649 - INFO - Making reservation started
+2024-11-12 23:50:10,649 - INFO -  for slot: Year: 2024, Month: 11, Day: 21, Hour: 20, Minute: 30
+2024-11-12 23:50:10,650 - INFO - Local CET Time: 2024-11-21 20:30:00
+2024-11-12 23:50:10,650 - INFO - Unix Timestamp: 1732213800
+2024-11-12 23:50:10,650 - INFO - ====== WebDriver manager ======
+2024-11-12 23:50:11,108 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-12 23:50:11,215 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-12 23:50:11,319 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-12 23:50:11,418 - INFO - Getting latest mozilla release info for v0.35.0
+2024-11-12 23:50:11,660 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.35.0/geckodriver-v0.35.0-linux64.tar.gz
+2024-11-12 23:50:12,166 - INFO - Driver downloading response is 200
+2024-11-12 23:50:12,390 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-12 23:50:12,992 - INFO - Driver has been saved in cache [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0]
+2024-11-12 23:50:12,993 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-12 23:50:29,825 - INFO - Opened the website
+2024-11-12 23:50:30,825 - INFO - Logged in successfully
+2024-11-12 23:50:33,861 - INFO - Saved cookies: [{'name': 'PHPSESSID', 'value': 'a6b2dreortjutans0ddq9lg07d', 'path': '/', 'domain': 'mypadelclubnijmegen.baanreserveren.nl', 'secure': True, 'httpOnly': True, 'sameSite': 'None'}]
+2024-11-12 23:50:33,861 - INFO - Waiting until after 00:00:01
+2024-11-13 00:00:01,459 - INFO - Starting the reservation process
+2024-11-13 00:00:01,862 - INFO - Navigated to reservations page
+2024-11-13 00:00:03,740 - INFO - Timeslot: 2024, Month: 11, Day: 21, Hour: 20, Minute: 30
+2024-11-13 00:00:03,740 - INFO - start_timestamp: 1732217400 
+2024-11-13 00:00:03,740 - INFO - timestamp in url: 1732217400
+2024-11-13 00:00:07,140 - INFO - Court 4302 is available at timestamp 1732217400!
+2024-11-13 00:00:17,506 - INFO - Browser closed
+2024-11-13 23:50:01,269 - INFO - Scheduler loop started at 23:50:01
+2024-11-13 23:50:10,270 - INFO - Starting the fetch_and_check_dates function
+2024-11-13 23:50:10,270 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-13 23:50:10,440 - INFO - Received response with status code: 200
+2024-11-13 23:50:10,441 - INFO - Successfully decoded JSON response
+2024-11-13 23:50:10,441 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}]
+2024-11-13 23:50:10,441 - INFO - Target date: 2024-11-22
+2024-11-13 23:50:10,441 - INFO - No bookings found for the date 2024-11-22
+2024-11-14 23:50:02,058 - INFO - Scheduler loop started at 23:50:02
+2024-11-14 23:50:10,059 - INFO - Starting the fetch_and_check_dates function
+2024-11-14 23:50:10,059 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-14 23:50:10,217 - INFO - Received response with status code: 200
+2024-11-14 23:50:10,217 - INFO - Successfully decoded JSON response
+2024-11-14 23:50:10,217 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}]
+2024-11-14 23:50:10,217 - INFO - Target date: 2024-11-23
+2024-11-14 23:50:10,217 - INFO - No bookings found for the date 2024-11-23
+2024-11-15 23:50:01,815 - INFO - Scheduler loop started at 23:50:01
+2024-11-15 23:50:10,816 - INFO - Starting the fetch_and_check_dates function
+2024-11-15 23:50:10,816 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-15 23:50:10,979 - INFO - Received response with status code: 200
+2024-11-15 23:50:10,979 - INFO - Successfully decoded JSON response
+2024-11-15 23:50:10,979 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}]
+2024-11-15 23:50:10,979 - INFO - Target date: 2024-11-24
+2024-11-15 23:50:10,980 - INFO - No bookings found for the date 2024-11-24
+2024-11-16 23:50:01,624 - INFO - Scheduler loop started at 23:50:01
+2024-11-16 23:50:10,624 - INFO - Starting the fetch_and_check_dates function
+2024-11-16 23:50:10,625 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-16 23:50:10,938 - INFO - Received response with status code: 200
+2024-11-16 23:50:10,938 - INFO - Successfully decoded JSON response
+2024-11-16 23:50:10,938 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}]
+2024-11-16 23:50:10,938 - INFO - Target date: 2024-11-25
+2024-11-16 23:50:10,938 - INFO - No bookings found for the date 2024-11-25
+2024-11-17 23:50:01,577 - INFO - Scheduler loop started at 23:50:01
+2024-11-17 23:50:10,578 - INFO - Starting the fetch_and_check_dates function
+2024-11-17 23:50:10,578 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-17 23:50:10,758 - INFO - Received response with status code: 200
+2024-11-17 23:50:10,758 - INFO - Successfully decoded JSON response
+2024-11-17 23:50:10,758 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}]
+2024-11-17 23:50:10,759 - INFO - Target date: 2024-11-26
+2024-11-17 23:50:10,761 - INFO - Year: 2024, Month: 11, Day: 26, Hour: 20, Minute: 0
+2024-11-17 23:50:10,761 - INFO - Running ReservationScheduler.py with parameters
+2024-11-17 23:50:10,989 - INFO - Making reservation started
+2024-11-17 23:50:10,989 - INFO -  for slot: Year: 2024, Month: 11, Day: 26, Hour: 20, Minute: 0
+2024-11-17 23:50:10,989 - INFO - Local CET Time: 2024-11-26 20:00:00
+2024-11-17 23:50:10,989 - INFO - Unix Timestamp: 1732644000
+2024-11-17 23:50:10,989 - INFO - ====== WebDriver manager ======
+2024-11-17 23:50:11,061 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-17 23:50:11,170 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-17 23:50:11,305 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-17 23:50:11,435 - INFO - Getting latest mozilla release info for v0.35.0
+2024-11-17 23:50:11,714 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.35.0/geckodriver-v0.35.0-linux64.tar.gz
+2024-11-17 23:50:12,039 - INFO - Driver downloading response is 200
+2024-11-17 23:50:12,689 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-17 23:50:13,295 - INFO - Driver has been saved in cache [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0]
+2024-11-17 23:50:13,296 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-17 23:50:20,451 - INFO - Opened the website
+2024-11-17 23:50:21,302 - INFO - Logged in successfully
+2024-11-17 23:50:24,306 - INFO - Saved cookies: [{'name': 'PHPSESSID', 'value': '546i3qkkjh7gep78jjd2tim0l7', 'path': '/', 'domain': 'mypadelclubnijmegen.baanreserveren.nl', 'secure': True, 'httpOnly': True, 'sameSite': 'None'}]
+2024-11-17 23:50:24,306 - INFO - Waiting until after 00:00:01
+2024-11-18 00:00:01,392 - INFO - Starting the reservation process
+2024-11-18 00:00:03,461 - INFO - Navigated to reservations page
+2024-11-18 00:00:05,344 - INFO - Timeslot: 2024, Month: 11, Day: 26, Hour: 20, Minute: 0
+2024-11-18 00:00:05,345 - INFO - start_timestamp: 1732647600 
+2024-11-18 00:00:05,345 - INFO - timestamp in url: 1732647600
+2024-11-18 00:00:07,537 - ERROR - Court 4302 is not available at timestamp 1732647600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-18 00:00:09,661 - ERROR - Court 4303 is not available at timestamp 1732647600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-18 00:00:11,773 - ERROR - Court 4301 is not available at timestamp 1732647600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-18 00:00:13,885 - ERROR - Court 4300 is not available at timestamp 1732647600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-18 00:00:16,018 - ERROR - Court 4299 is not available at timestamp 1732647600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-18 00:00:18,145 - ERROR - Court 4293 is not available at timestamp 1732647600: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-18 00:00:18,146 - INFO - timestamp in url: 1732649400
+2024-11-18 00:00:20,275 - ERROR - Court 4302 is not available at timestamp 1732649400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-18 00:00:22,390 - ERROR - Court 4303 is not available at timestamp 1732649400: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2024-11-18 00:00:25,668 - INFO - Court 4301 is available at timestamp 1732649400!
+2024-11-18 00:00:36,122 - INFO - Browser closed
+2024-11-18 23:50:01,952 - INFO - Scheduler loop started at 23:50:01
+2024-11-18 23:50:10,954 - INFO - Starting the fetch_and_check_dates function
+2024-11-18 23:50:10,954 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-18 23:50:11,172 - INFO - Received response with status code: 200
+2024-11-18 23:50:11,172 - INFO - Successfully decoded JSON response
+2024-11-18 23:50:11,172 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}, {'id': '79', 'user_id': '2', 'booking_date': '2024-11-28 00:00:00', 'booking_time': '20:30:00'}]
+2024-11-18 23:50:11,172 - INFO - Target date: 2024-11-27
+2024-11-18 23:50:11,177 - INFO - Year: 2024, Month: 11, Day: 27, Hour: 16, Minute: 0
+2024-11-18 23:50:11,178 - INFO - Running ReservationScheduler.py with parameters
+2024-11-18 23:50:11,491 - INFO - Making reservation started
+2024-11-18 23:50:11,492 - INFO -  for slot: Year: 2024, Month: 11, Day: 27, Hour: 16, Minute: 0
+2024-11-18 23:50:11,492 - INFO - Local CET Time: 2024-11-27 16:00:00
+2024-11-18 23:50:11,492 - INFO - Unix Timestamp: 1732716000
+2024-11-18 23:50:11,492 - INFO - ====== WebDriver manager ======
+2024-11-18 23:50:11,582 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-18 23:50:11,709 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-18 23:50:11,831 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-18 23:50:11,955 - INFO - Getting latest mozilla release info for v0.35.0
+2024-11-18 23:50:12,289 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.35.0/geckodriver-v0.35.0-linux64.tar.gz
+2024-11-18 23:50:12,845 - INFO - Driver downloading response is 200
+2024-11-18 23:50:13,690 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-18 23:50:14,081 - INFO - Driver has been saved in cache [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0]
+2024-11-18 23:50:14,082 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-18 23:50:21,431 - INFO - Opened the website
+2024-11-18 23:50:22,144 - INFO - Logged in successfully
+2024-11-18 23:50:25,148 - INFO - Saved cookies: [{'name': 'PHPSESSID', 'value': 'tsd1pqdl3oko62no5hidg5204k', 'path': '/', 'domain': 'mypadelclubnijmegen.baanreserveren.nl', 'secure': True, 'httpOnly': True, 'sameSite': 'None'}]
+2024-11-18 23:50:25,148 - INFO - Waiting until after 00:00:01
+2024-11-19 00:00:01,242 - INFO - Starting the reservation process
+2024-11-19 00:00:01,739 - INFO - Navigated to reservations page
+2024-11-19 00:00:03,666 - INFO - Timeslot: 2024, Month: 11, Day: 27, Hour: 16, Minute: 0
+2024-11-19 00:00:03,666 - INFO - start_timestamp: 1732719600 
+2024-11-19 00:00:03,666 - INFO - timestamp in url: 1732719600
+2024-11-19 00:00:04,125 - ERROR - Error selecting end time: Message: Could not locate element with index 1; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+
+2024-11-19 00:00:07,323 - INFO - Court 4303 is available at timestamp 1732719600!
+2024-11-19 00:00:17,681 - INFO - Browser closed
+2024-11-19 23:50:01,420 - INFO - Scheduler loop started at 23:50:01
+2024-11-19 23:50:10,421 - INFO - Starting the fetch_and_check_dates function
+2024-11-19 23:50:10,421 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-19 23:50:10,611 - INFO - Received response with status code: 200
+2024-11-19 23:50:10,612 - INFO - Successfully decoded JSON response
+2024-11-19 23:50:10,612 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}, {'id': '79', 'user_id': '2', 'booking_date': '2024-11-28 00:00:00', 'booking_time': '20:30:00'}, {'id': '80', 'user_id': '2', 'booking_date': '2024-12-03 00:00:00', 'booking_time': '20:00:00'}, {'id': '81', 'user_id': '2', 'booking_date': '2024-12-05 00:00:00', 'booking_time': '20:30:00'}]
+2024-11-19 23:50:10,612 - INFO - Target date: 2024-11-28
+2024-11-19 23:50:10,614 - INFO - Year: 2024, Month: 11, Day: 28, Hour: 20, Minute: 30
+2024-11-19 23:50:10,614 - INFO - Running ReservationScheduler.py with parameters
+2024-11-19 23:50:10,833 - INFO - Making reservation started
+2024-11-19 23:50:10,833 - INFO -  for slot: Year: 2024, Month: 11, Day: 28, Hour: 20, Minute: 30
+2024-11-19 23:50:10,833 - INFO - Local CET Time: 2024-11-28 20:30:00
+2024-11-19 23:50:10,833 - INFO - Unix Timestamp: 1732818600
+2024-11-19 23:50:10,833 - INFO - ====== WebDriver manager ======
+2024-11-19 23:50:10,917 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-19 23:50:11,040 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-19 23:50:11,155 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-19 23:50:11,274 - INFO - Getting latest mozilla release info for v0.35.0
+2024-11-19 23:50:11,541 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.35.0/geckodriver-v0.35.0-linux64.tar.gz
+2024-11-19 23:50:12,091 - INFO - Driver downloading response is 200
+2024-11-19 23:50:12,698 - INFO - Get LATEST geckodriver version for 132.0 firefox
+2024-11-19 23:50:13,239 - INFO - Driver has been saved in cache [/home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0]
+2024-11-19 23:50:13,240 - INFO - Using geckodriver from: /home/Koen/.wdm/drivers/geckodriver/linux64/v0.35.0/geckodriver
+2024-11-19 23:50:19,968 - INFO - Opened the website
+2024-11-19 23:50:20,769 - INFO - Logged in successfully
+2024-11-19 23:50:23,773 - INFO - Saved cookies: [{'name': 'PHPSESSID', 'value': '01i8cpcmr3gqvr0q4q3i7nhhes', 'path': '/', 'domain': 'mypadelclubnijmegen.baanreserveren.nl', 'secure': True, 'httpOnly': True, 'sameSite': 'None'}]
+2024-11-19 23:50:23,773 - INFO - Waiting until after 00:00:01
+2024-11-20 00:00:01,370 - INFO - Starting the reservation process
+2024-11-20 00:00:01,791 - INFO - Navigated to reservations page
+2024-11-20 00:00:03,739 - INFO - Timeslot: 2024, Month: 11, Day: 28, Hour: 20, Minute: 30
+2024-11-20 00:00:03,739 - INFO - start_timestamp: 1732822200 
+2024-11-20 00:00:03,739 - INFO - timestamp in url: 1732822200
+2024-11-20 00:00:07,107 - INFO - Court 4302 is available at timestamp 1732822200!
+2024-11-20 00:00:17,769 - INFO - Browser closed
+2024-11-20 23:50:01,589 - INFO - Scheduler loop started at 23:50:01
+2024-11-20 23:50:10,590 - INFO - Starting the fetch_and_check_dates function
+2024-11-20 23:50:10,590 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-20 23:50:10,832 - INFO - Received response with status code: 200
+2024-11-20 23:50:10,833 - INFO - Successfully decoded JSON response
+2024-11-20 23:50:10,833 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}, {'id': '79', 'user_id': '2', 'booking_date': '2024-11-28 00:00:00', 'booking_time': '20:30:00'}, {'id': '80', 'user_id': '2', 'booking_date': '2024-12-03 00:00:00', 'booking_time': '20:00:00'}, {'id': '81', 'user_id': '2', 'booking_date': '2024-12-05 00:00:00', 'booking_time': '20:30:00'}]
+2024-11-20 23:50:10,833 - INFO - Target date: 2024-11-29
+2024-11-20 23:50:10,833 - INFO - No bookings found for the date 2024-11-29
+2024-11-21 23:50:01,471 - INFO - Scheduler loop started at 23:50:01
+2024-11-21 23:50:10,472 - INFO - Starting the fetch_and_check_dates function
+2024-11-21 23:50:10,472 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-21 23:50:10,659 - INFO - Received response with status code: 200
+2024-11-21 23:50:10,659 - INFO - Successfully decoded JSON response
+2024-11-21 23:50:10,659 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}, {'id': '79', 'user_id': '2', 'booking_date': '2024-11-28 00:00:00', 'booking_time': '20:30:00'}, {'id': '80', 'user_id': '2', 'booking_date': '2024-12-03 00:00:00', 'booking_time': '20:00:00'}, {'id': '81', 'user_id': '2', 'booking_date': '2024-12-05 00:00:00', 'booking_time': '20:30:00'}, {'id': '82', 'user_id': '2', 'booking_date': '2024-12-10 00:00:00', 'booking_time': '20:00:00'}]
+2024-11-21 23:50:10,660 - INFO - Target date: 2024-11-30
+2024-11-21 23:50:10,660 - INFO - No bookings found for the date 2024-11-30
+2024-11-22 23:50:01,270 - INFO - Scheduler loop started at 23:50:01
+2024-11-22 23:50:10,271 - INFO - Starting the fetch_and_check_dates function
+2024-11-22 23:50:10,271 - INFO - Sending request to URL: https://code4u.nu/scheduler/get_data.php
+2024-11-22 23:50:10,459 - INFO - Received response with status code: 200
+2024-11-22 23:50:10,459 - INFO - Successfully decoded JSON response
+2024-11-22 23:50:10,459 - INFO - Received data: [{'id': '65', 'user_id': '2', 'booking_date': '2024-11-21 00:00:00', 'booking_time': '20:30:00'}, {'id': '67', 'user_id': '2', 'booking_date': '2024-11-12 00:00:00', 'booking_time': '20:00:00'}, {'id': '68', 'user_id': '2', 'booking_date': '2024-11-13 00:00:00', 'booking_time': '20:00:00'}, {'id': '69', 'user_id': '2', 'booking_date': '2024-11-14 00:00:00', 'booking_time': '17:00:00'}, {'id': '70', 'user_id': '2', 'booking_date': '2024-11-15 00:00:00', 'booking_time': '20:00:00'}, {'id': '71', 'user_id': '2', 'booking_date': '2024-11-16 00:00:00', 'booking_time': '20:00:00'}, {'id': '72', 'user_id': '2', 'booking_date': '2024-11-17 00:00:00', 'booking_time': '20:00:00'}, {'id': '73', 'user_id': '2', 'booking_date': '2024-11-18 00:00:00', 'booking_time': '20:00:00'}, {'id': '74', 'user_id': '2', 'booking_date': '2024-11-19 00:00:00', 'booking_time': '20:00:00'}, {'id': '75', 'user_id': '2', 'booking_date': '2024-11-20 00:00:00', 'booking_time': '16:00:00'}, {'id': '77', 'user_id': '2', 'booking_date': '2024-11-26 00:00:00', 'booking_time': '20:00:00'}, {'id': '78', 'user_id': '2', 'booking_date': '2024-11-27 00:00:00', 'booking_time': '16:00:00'}, {'id': '79', 'user_id': '2', 'booking_date': '2024-11-28 00:00:00', 'booking_time': '20:30:00'}, {'id': '80', 'user_id': '2', 'booking_date': '2024-12-03 00:00:00', 'booking_time': '20:00:00'}, {'id': '81', 'user_id': '2', 'booking_date': '2024-12-05 00:00:00', 'booking_time': '20:30:00'}, {'id': '82', 'user_id': '2', 'booking_date': '2024-12-10 00:00:00', 'booking_time': '20:00:00'}]
+2024-11-22 23:50:10,460 - INFO - Target date: 2024-12-01
+2024-11-22 23:50:10,460 - INFO - No bookings found for the date 2024-12-01
