@@ -40,7 +40,8 @@ This project automates the reservation process for padel courts using a Python s
     
     ```
 
-2. **Make sure to provide accurate details for your login credentials and any other necessary data for the reservation process. PLEASE NOTE: The script runs via a folder, install Python there (my folder was: /home/Koen/reservationtool_env) You will see the reference in more files, so set it all to your correct folder.**
+2. **Make sure to provide accurate details for your login credentials and any other necessary data for the reservation process. 
+PLEASE NOTE: The script runs via a folder, install Python there (my folder was: /home/Koen/reservationtool_env) You will see the reference in more files, so set it all to your correct folder.**
 
 ## Running the Script
 
