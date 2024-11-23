@@ -33,12 +33,12 @@ This project automates the reservation process for padel courts using a Python s
 
 1. **Adjust the coding variables for login and reservation details:**
 
-    Open the script `reservation_script.py` and modify the following variables:
+    Open the script `ReservationScheduler.py` and modify the following variables:
     ```python
-    # Example variables to set
+
     USERNAME = 'your_username'
     PASSWORD = 'your_password'
-    RESERVATION_URL = 'https://example.com/reservation'
+    
     ```
 
 2. **Make sure to provide accurate details for your login credentials and any other necessary data for the reservation process.**
