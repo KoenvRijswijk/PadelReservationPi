@@ -53,7 +53,7 @@ Run the script manually with the following command:
 ```bash
 python reservation_script.py
 
-## Automatically via Cron Job
+Automatically via Cron Job
 Navigate to the project directory:
 
 bash
@@ -68,3 +68,6 @@ bash
 # Example: Run the script every day at 8:00 AM
 0 8 * * * cd /path/to/your/project && /usr/bin/python3 reservation_script.py
 Save and exit the crontab editor.
+
+KOEN: 
+45 23 * * * /bin/bash /home/Koen/reservationtool_env/run_get_dates.sh >> /home/Koen/reservationtool_env/get_dates.log 2>&1 >> /home/Koen/reservationtool_env/get_dates.log 2>&1
