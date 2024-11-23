@@ -53,7 +53,7 @@ Run the script manually with the following command:
 ```bash
 python reservation_script.py
 
-##Automatically via Cron Job
+## Automatically via Cron Job
 Navigate to the project directory:
 
 bash
