@@ -61,14 +61,10 @@ cd /path/to/your/project
 Open the crontab file:
 
 bash
-```
 crontab -e
 Add a new cron job to run the script at the desired time:
-```
 
 bash
-```
 # Example: Run the script every day at 8:00 AM
 0 8 * * * cd /path/to/your/project && /usr/bin/python3 reservation_script.py
 Save and exit the crontab editor.
-```
