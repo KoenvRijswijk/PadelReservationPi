@@ -1,5 +1,3 @@
-# PadelReservationPi
-Padel Reservation via Rasberry Pi
 # Padel Reservation via Raspberry Pi
 
 This project automates the reservation process for padel courts using a Python script running on a Raspberry Pi. The script uses Selenium to interact with the reservation system and can be scheduled to run automatically via a cron job.
@@ -15,14 +13,14 @@ This project automates the reservation process for padel courts using a Python s
 1. **Clone the repository:**
     ```bash
     git clone https://github.com/yourusername/padel-reservation.git
-    cd padel-reservation
+    cd padelreservation_env
     ```
 
-2. **Install the required Python packages:**
+2. **Install the required Python packages in your running folder (eg: /home/Koen/reservationtool_env)0**
     ```bash
-    pip install -r requirements.txt
-    python
+    pip install python 
     ```
+    **Please note: the script runs via a folder, instal python there (my folder was: /home/Koen/reservationtool_env) You will see the reference in more files, so set it all to your correct folder. 
 
 3. **Download and install ChromeDriver:**
     ```bash
