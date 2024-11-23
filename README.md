@@ -20,9 +20,9 @@ This project automates the reservation process for padel courts using a Python s
     ```bash
     pip install python 
     ```
-    **Please note: the script runs via a folder, instal python there (my folder was: /home/Koen/reservationtool_env) You will see the reference in more files, so set it all to your correct folder. **
+3. **The script runs via a folder, instal python there (my folder was: /home/Koen/reservationtool_env) You will see the reference in more files, so set it all to your correct folder. **
 
-3. **Download and install ChromeDriver:**
+4. **Download and install ChromeDriver:**
     ```bash
     wget https://chromedriver.storage.googleapis.com/your-version/chromedriver_linux64.zip
     unzip chromedriver_linux64.zip
