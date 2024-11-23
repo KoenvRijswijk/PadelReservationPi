@@ -73,3 +73,9 @@ KOEN:
 step1: source /home/Koen/reservationtool_env/bin/activate
 step2: contab -e
 step3: 50 23 * * * /bin/bash /home/Koen/reservationtool_env/run_get_dates.sh >> /home/Koen/reservationtool_env/get_dates.log 2>&1 >> /home/Koen/reservationtool_env/get_dates.log 2>&1
+tip:
+ctrl+o save  crontab (press enter)
+ctrl-x leave crontab
+see log file for errors !!
+:-D
+
