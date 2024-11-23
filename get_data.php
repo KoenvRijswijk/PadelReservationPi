@@ -1,7 +1,7 @@
 <?php
 $servername = "84.241.177.133";
 $username = "qb118551_Scheduler";
-$password = "Ikbenspirit!123";
+$password = " PLEASE ASK ME ? ;
 $dbname = "qb118551_PadelSchedule";
 
 // Create connection
