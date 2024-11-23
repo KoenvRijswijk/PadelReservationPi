@@ -167,8 +167,8 @@ def main():
     start_time_hh = int(sys.argv[4])
     start_time_min = int(sys.argv[5])
 
-    my_username = "koenvrijswijk@gmail.com"
-    my_password = "Bonsai!11"
+    my_username = " * "
+    my_password = " * "
     end_time_hh = (start_time_hh + 2) % 24
     end_time_min = 0
     order = [5, 6, 4, 3, 2, 1]  # Courts order of preference
