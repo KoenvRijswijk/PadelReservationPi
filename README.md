@@ -70,4 +70,4 @@ bash
 Save and exit the crontab editor.
 
 KOEN: 
-45 23 * * * /bin/bash /home/Koen/reservationtool_env/run_get_dates.sh >> /home/Koen/reservationtool_env/get_dates.log 2>&1 >> /home/Koen/reservationtool_env/get_dates.log 2>&1
+50 23 * * * /bin/bash /home/Koen/reservationtool_env/run_get_dates.sh >> /home/Koen/reservationtool_env/get_dates.log 2>&1 >> /home/Koen/reservationtool_env/get_dates.log 2>&1
