@@ -69,5 +69,7 @@ bash
 0 8 * * * cd /path/to/your/project && /usr/bin/python3 reservation_script.py
 Save and exit the crontab editor.
 
-KOEN: 
-50 23 * * * /bin/bash /home/Koen/reservationtool_env/run_get_dates.sh >> /home/Koen/reservationtool_env/get_dates.log 2>&1 >> /home/Koen/reservationtool_env/get_dates.log 2>&1
+KOEN:
+step1: source /home/Koen/reservationtool_env/bin/activate
+step2: contab -e
+step3: 50 23 * * * /bin/bash /home/Koen/reservationtool_env/run_get_dates.sh >> /home/Koen/reservationtool_env/get_dates.log 2>&1 >> /home/Koen/reservationtool_env/get_dates.log 2>&1
